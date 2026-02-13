@@ -2,6 +2,7 @@
 
 let comando = prompt("Por davor, digite o comando:")
 
+//Declaração de casos
 if (comando != null && comando !== "") {
 switch(comando){
   case "start":
